@@ -194,7 +194,7 @@
     var message = document.getElementById("fMsg").value.trim();
     return {
       subject: "Website Enquiry — " + product + " — " + (name || "Customer"),
-      body: "Bula Western Marine team,\n\nName: " + name + "\nPhone: " + (phone || "—") + "\nInterested in: " + product + "\n\nMessage:\n" + message + "\n\n— Sent from the Western Marine concept website"
+      body: "Bula Western Marine team,\n\nName: " + name + "\nPhone: " + (phone || "—") + "\nInterested in: " + product + "\n\nMessage:\n" + message + "\n\n— Sent from the Western Marine website"
     };
   }
 
@@ -316,7 +316,7 @@
       var day = map.weekday;
       var mins = parseInt(map.hour, 10) * 60 + parseInt(map.minute, 10);
       var text = "";
-      if (day === "Sun") text = "Sunday — call to confirm today's hours";
+      if (day === "Sun") text = "Closed today · open Monday at 8:00am";
       else if (day === "Sat") {
         text = mins >= 480 && mins < 780
           ? "Open now · until 1:00pm Fiji time"
