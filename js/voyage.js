@@ -1,4 +1,3 @@
-// The 24 fps Flow shot is silent and driven entirely by document scroll.
 (() => {
   const track = document.querySelector('#top');
   const scene = track.querySelector('.scene');
@@ -10,7 +9,7 @@
   const ctx = canvas.getContext('2d');
   const pins = [...vessel.querySelectorAll('.pin')];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const mobile = matchMedia('(max-width:760px)');
+  const mobile = matchMedia('(max-width:760px) and (min-height:501px), (max-width:539px)');
   const last = 191;
   // Hull, painted side and engine anchors in a 320 x 180 reference grid.
   const marks = [
@@ -44,7 +43,8 @@
 
   // Fit the bow and engines within the mobile frame, fading the sky and water at its edges.
   function imageScale() {
-    const fit=mobile.matches ? Math.min(height/180,width/179) : height/180;
+    const maxScale = mobile.matches ? width/179 : (width*.55-26)/170;
+    const fit = Math.min(height/180,maxScale);
     return Math.max(width/320,fit);
   }
   function place(i) {
@@ -58,13 +58,15 @@
     // Leave room for the engine point unless that would put the bow under the headline.
     const start=Math.max(width*.435-159*scale,Math.min(width*.48-159*scale,width-26-309*scale));
     const end=width*.455-112*scale;
-    const x = mobile.matches
+    const desired = mobile.matches
       ? Math.max(width-320*scale,Math.min(0,width*.5-(234-32*pan)*scale))
       : Math.max(width-320*scale,Math.min(width*.085,start+(end-start)*pan));
+    // Reserve a full touch target at the stern throughout the pan.
+    const x = Math.max(width-320*scale,Math.min(desired,width-24-at(5)*scale));
     const y = (height-180*scale)*.5;
     vessel.style.transform = 'translate3d('+x+'px,'+y+'px,0)';
     pins.forEach((pin,j)=>{
-      const px=at(j*2+1)*scale, py=at(j*2+2)*scale;
+      const px=Math.min(at(j*2+1)*scale,width-x-24), py=at(j*2+2)*scale;
       pin.style.left=px+'px';
       pin.style.top=py+'px';
       pin.hidden=x+px>width-22 || x+px<22 || y+py>height-24;
@@ -148,6 +150,7 @@
     width=layer.clientWidth;
     height=layer.clientHeight;
     const scale=imageScale();
+    vessel.classList.toggle('inset-film',180*scale < height-1);
     vessel.style.width=320*scale+'px';
     vessel.style.height=180*scale+'px';
     distance=play ? track.offsetHeight-scene.offsetHeight : 0;
@@ -156,8 +159,7 @@
     hero.style.setProperty('--sail',progress);
     place(Math.max(0,frame));
     if(ctx){
-      hero.style.setProperty('--sail',position/last);
-    const i=Math.round(position);
+      const i=Math.round(position);
       if(!cache.has(i))load(i);
       show(i);
       prepare();

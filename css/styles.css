@@ -1,12 +1,3 @@
-/* Hallmark · shape: Index · genre: modern-minimal · theme: brand · redesign: full
- * paper: oklch(100% 0 0) · accent: oklch(83% 0.13 194) · display: Source Serif 4 · body: Manrope · hero: Poster · nav: balanced bar · footer: mast · signature: the scroll-linked Walu Bay boat catalogue
- * axes: white/serif/aqua · posture: Poster · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: R, shortened the narrow category links */
-/* Hallmark · reworded "Fiji’s marine supply hub." to "Marine supplies for Fiji." · 19 names the opener */
-/* Hallmark · finish-review: subagent · 3 resolved (photo order, link spacing and category count) */
-/* Hallmark · hero-review: ship · phone crop adjusted for engine point */
-/* Hallmark · waive 44c · Poster with full-width moving ocean · the film fills the space through the navigation rail */
-/* Hallmark · waive 79 · Poster with active scroll controls and wake · the scene remains visible beneath the text */
 @import url("./tokens.css");
 @import url("./base.css");
 @font-face{font-family:"Source Serif 4";src:url(../assets/serif.woff2);font-weight:200 900;font-display:swap}
@@ -906,7 +897,7 @@ body:has(dialog[open]){overflow:hidden}
   #hint {font-size:11px}
 }
 
-/* Flow sequence. The scene stays in normal document flow after the final frame. */
+/* Scroll-driven boat sequence */
 #top.film::after { content:""; display:block; height:100svh }
 .film .scene { position:sticky; top:0 }
 .film .hero { height:max(610px,100svh - 145px) }
@@ -1156,3 +1147,41 @@ select.is-picked {box-shadow:0 0 0 3px var(--aqua)}
 @media(min-width:901px) {
  .hero h1 {font-size:clamp(60px,6.15vw,96px)}
 }
+
+/* Keep the full vessel in view on tall tablets and narrow phones. */
+.vessel.inset-film canvas {
+  mask-image:linear-gradient(transparent,var(--abyss) 17% 84%,transparent);
+}
+@media(max-width:760px) {
+  .hero,.film .hero {height:clamp(500px,100svh,990px)}
+  .voyage {top:clamp(310px,42svh,380px)}
+  .hero-copy {padding-top:calc(var(--header-h) + clamp(18px,4svh,40px))}
+}
+@media(max-width:760px) and (max-height:700px) {
+  .hero h1 {font-size:clamp(37px,10.8vw,45px)}
+  .hero-sub,.hero.at-sea .hero-sub {font-size:14px;line-height:1.45;margin:12px 0}
+  .hero-foot {bottom:10px}
+  .voyage {top:270px;bottom:24px}
+}
+
+/* Compact, side-by-side layout for landscape phones. */
+@media(min-width:540px) and (max-height:500px) {
+  :root {--header-h:56px;--edge:4%}
+  #top.film::after {height:60svh}
+  .hero,.film .hero {height:max(320px,100svh);padding-top:var(--header-h);align-items:center}
+  .hero-media,.voyage {top:0;bottom:0}
+  .hero-media img {object-position:70% center}
+  .hero-media:after,.voyage:after {background:linear-gradient(90deg,var(--abyss) 8%,var(--tone-67) 36%,transparent 65%),linear-gradient(0deg,var(--tone-66),transparent 30%)}
+  .hero-copy {padding:0 0 46px}
+  .hero h1 {font-size:clamp(29px,5.1vw,43px)}
+  .hero-sub,.hero.at-sea .hero-sub {width:42vw;font-size:clamp(13px,1.8vw,16px);line-height:1.35;margin:9px 0}
+  .hero-actions {gap:8px}
+  .hero-actions .btn {padding:6px 10px;font-size:clamp(12px,1.6vw,14px);min-height:44px}
+  .hero-foot {bottom:5px}
+  .hero-foot button {width:44px;height:44px}
+  .film .at-sea .scroll-guide {display:none}
+}
+@media(min-width:540px) and (max-width:700px) and (max-height:500px) {
+  .hero-actions .btn svg {display:none}
+}
+.voyage .pin:last-child span {right:0}

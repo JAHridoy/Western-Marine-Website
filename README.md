@@ -1,8 +1,8 @@
-# Western Marine Pte Ltd — Concept Website
+# Western Marine Pte Ltd
 
-A concept website for **Western Marine Pte Ltd**, Suva, Fiji — "Fiji's One-Stop Shop for Marine Supplies — Since 2003" (177 Foster Road, Walu Bay, Suva).
+Marine supplies and workshop services at 177 Foster Road, Walu Bay, Suva, Fiji.
 
-This is a **concept redesign** created to demonstrate what a modern website for the company could look like. It is not the company's official website (the official site is [wm2003.com](https://www.wm2003.com)).
+[GitHub Pages](https://jahridoy.github.io/Western-Marine-Website/) · [Planned launch domain](https://www.wm2003.com)
 
 ## What's inside
 
