@@ -6,8 +6,9 @@ This is a **concept redesign** created to demonstrate what a modern website for 
 
 ## What's inside
 
-- `index.html` — the page: hero, about, a filterable product catalogue (Fiberglass & Composites, Paints, Marine Hardware, Fishing Tackle, Air-Con & Refrigeration, Hardware / Tools / Batteries), services, who we serve, FAQ, and contact with an enquiry form
-- `css/styles.css` — layout, type, and motion
+- `index.html` — the page: hero, about, five product categories, workshop services, FAQs and an email enquiry form
+- `js/explore.js` — homepage carousel and interactive boat
+- `css/styles.css` — layout, type and motion, with shared foundations in `css/base.css` and `css/tokens.css`
 - `js/main.js` — menu, catalogue filter, enquiry form, and scroll behaviour
 - `assets/` — optimized photographs, a grain texture, and the favicon
 
@@ -15,10 +16,22 @@ This is a **concept redesign** created to demonstrate what a modern website for 
 
 Open `index.html` in any browser, or enable **GitHub Pages** for this repository (Settings → Pages → deploy from the branch) to get a shareable live link. There is no build step.
 
-Smooth scrolling uses [Lenis](https://github.com/darkroomengineering/lenis) from a CDN. If that script does not load, the page still works with normal scrolling.
+## Interactive catalogue
 
-## Photography
+The opening banner scrubs through 192 silent frames from the supplied Google Flow clip (1280 × 720, 24 fps). `js/voyage.js` controls the sticky scroll range, directional frame cache, responsive camera framing and three clickable points. Reduced motion and data saver use a still frame. The original MP4 stays outside the site.
 
-Photography on the page is illustrative. It shows the types of products, work and harbour settings the company supplies, rather than the actual store, workshop or staff.
+To reproduce the frame sequence in an empty `assets/voyage` directory, run:
 
-The photographs are from [Pexels](https://www.pexels.com/license/), which does not require attribution. They were cropped and recompressed for the page.
+```sh
+ffmpeg -i Boat_traveling_on_ocean_water_2389891f.mp4 -an -c:v libwebp -quality 72 -compression_level 3 -start_number 0 assets/voyage/%03d.webp
+```
+
+Explore in 3D loads a local copy of Three.js on demand. Drag the model or focus it and use the arrow keys. Zoom with the mouse wheel, pinch, +/− buttons or keys. Use the rotation toggle for a slow orbit, and Reset view or Home to return to the hull. Hull, Paint and Parts link to matching product filters. These links remain available when WebGL is unavailable. The form opens a draft in the visitor’s email app.
+
+## Content and assets
+
+The [July 2025 company profile](https://web.archive.org/web/20250710053354/https://wm2003.com/) and [contact page](https://web.archive.org/web/20250710070254/http://wm2003.com/contact-us/) document core supplies, workshop services and contact details. The [APCO dealer locator](https://www.apcocoatings.com/make-your-plan/locate-a-dealer) lists Western Marine at 177 Foster Road. The [Suva Facebook page](https://www.facebook.com/p/Western-Marine-Suva-100086116125529/) supplied indexed fiberglass details. [Cybo](https://www.cybo.com/FJ-biz/western-marine-limited) supports hardware and hydraulic repairs. [Volza](https://www.volza.com/company-profile/western-marine-pte-limited-61034652/import/) documents a hydraulic oil shipment.
+
+These sources do not establish live inventory or workshop availability. Confirm hours, personnel, contacts and current service scope before public launch.
+
+The boat footage is AI-generated and the 3D model is illustrative. Other photographs are from [Pexels](https://www.pexels.com/license/). Local Manrope, Source Serif 4, Lucide and Three.js licenses are in assets/.

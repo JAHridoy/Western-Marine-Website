@@ -3,65 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>document.documentElement.classList.remove("no-js");</script>
+<script>document.documentElement.classList.replace("no-js","js");</script>
 <title>Western Marine Pte Ltd — Marine Supplies, Suva, Fiji</title>
-<meta name="description" content="Concept site for Western Marine Pte Ltd, Walu Bay, Suva — Fiji's one-stop shop for marine supplies since 2003. Fiberglass, paints, hardware, fishing gear and air-conditioning. Not the official wm2003.com.">
+<meta name="description" content="Concept site for Western Marine Pte Ltd, Walu Bay, Suva — Fiji's one-stop shop for marine supplies since 2003. Marine spare parts, APCO paints, fiberglass and workshop engineering. Not the official wm2003.com.">
 <meta name="theme-color" content="#07141c">
 <meta property="og:title" content="Western Marine Pte Ltd — Marine Supplies, Suva">
 <meta property="og:description" content="A concept website for Western Marine Pte Ltd, Walu Bay. Fiji's one-stop marine supplies store since 2003.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/images/og.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css">
 <link rel="stylesheet" href="css/styles.css">
-<link rel="preload" as="image" href="assets/images/hero-800.webp" media="(max-width: 700px)" type="image/webp">
-<link rel="preload" as="image" href="assets/images/hero-1280.webp" media="(min-width: 701px)" imagesrcset="assets/images/hero-1280.webp 1280w, assets/images/hero-2000.webp 2000w" imagesizes="100vw" type="image/webp">
+<link rel="preload" as="font" href="assets/serif.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="assets/manrope.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/voyage/000.webp">
 </head>
 <body>
 <div class="progress" aria-hidden="true"><span></span></div>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="topbar">
-  <div class="wrap">
-    <p class="topbar-concept">Concept site</p>
-    <p class="topbar-addr">177 Foster Road, Walu Bay, Suva — corner of Foster &amp; Amra St</p>
-    <p class="topbar-hours">Mon–Fri 8am–5pm · Sat 8am–1pm</p>
-    <p class="topbar-contact"><a href="tel:+6793319888">+679 331 9888</a></p>
-  </div>
-</div>
-
 <header class="site-header" id="header">
   <div class="bar">
-    <a class="logo" href="#top">
-      <span class="logo-mark" aria-hidden="true">
-        <svg viewBox="0 0 64 64" fill="none">
-          <circle cx="32" cy="32" r="22" stroke="currentColor" stroke-width="1.4"/>
-          <path d="M32 14v30" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-          <circle cx="32" cy="18" r="2.3" fill="currentColor"/>
-          <path d="M20 28h24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M22.5 28c0 7.2 4 13 9.5 15.4 5.5-2.4 9.5-8.2 9.5-15.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M21.5 45.5c3 3.2 6.6 4.8 10.5 4.8s7.5-1.6 10.5-4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-        </svg>
-      </span>
-      <span class="logo-text">
-        <strong>Western Marine</strong>
-        <small>Concept · Suva · Since 2003</small>
-      </span>
+    <a class="logo" href="#top" aria-label="Western Marine home">
+      <svg viewBox="0 0 64 48" width="60" fill="currentColor" aria-hidden="true">
+        <path d="M0 31Q22 3 58 4Q39 8 31 24Q16 21 0 31" fill="#45e1df"/>
+        <path d="M2 36C26 9 40 45 64 20C43 55 25 21 2 36"/>
+        <path d="M8 42C28 26 38 49 56 36C38 55 29 33 8 42" fill="#45e1df"/>
+      </svg>
+      <span>WESTERN<br><b>MARINE</b></span>
     </a>
     <nav class="main-nav" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#products">Products</a>
-      <a href="#services">Services</a>
-      <a href="#customers">Who we serve</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
+      <a href="#top">Home</a><a href="#products">Products</a><a href="#services">Services</a><a href="#about">About us</a><a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
-      <a class="header-phone" href="tel:+6793319888">+679 331 9888</a>
-      <a class="btn btn-brass btn-enquire" href="#contact">Enquire <span class="arr" aria-hidden="true">→</span></a>
+      <a class="call" href="tel:+6793319888"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-phone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /> </svg> +679 331 9888</a>
+      <a class="btn btn-brass btn-enquire" href="#contact">Get a quote <!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg> </a>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navPanel">
         <span class="sr">Menu</span>
         <span class="burger" aria-hidden="true"></span>
@@ -72,10 +47,10 @@
 
 <div class="nav-panel" id="navPanel" hidden>
   <nav aria-label="Mobile">
-    <a href="#about">About <small>01</small></a>
+    <a href="#top">Home <small>01</small></a>
     <a href="#products">Products <small>02</small></a>
     <a href="#services">Services <small>03</small></a>
-    <a href="#customers">Who we serve <small>04</small></a>
+    <a href="#about">About <small>04</small></a>
     <a href="#faq">FAQ <small>05</small></a>
     <a href="#contact">Contact <small>06</small></a>
   </nav>
@@ -83,98 +58,92 @@
 </div>
 
 <main id="main">
-  <section class="hero" id="top">
-    <div class="hero-media">
-      <picture>
-        <source media="(max-width: 700px)" srcset="assets/images/hero-800.webp" type="image/webp">
-        <source srcset="assets/images/hero-1280.webp 1280w, assets/images/hero-2000.webp 2000w" sizes="100vw" type="image/webp">
-        <img src="assets/images/hero-1280.webp" alt="" width="2000" height="1250" fetchpriority="high" decoding="async">
-      </picture>
-    </div>
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="hero-grain" aria-hidden="true"></div>
-    <div class="hero-copy">
-      <p class="eyebrow light">Concept site · Walu Bay, Suva</p>
-      <h1>Fiji's one-stop shop for <em>marine supplies</em> — since 2003</h1>
-      <p class="hero-sub">From fiberglass and resin to marine paints, hardware, fishing gear and air-conditioning — everything a boat, a workshop and a business needs, under one roof at 177 Foster Road.</p>
-      <div class="hero-actions">
-        <a class="btn btn-brass" href="#products">Browse products <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="#contact">Get a quote</a>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Western+Marine+Limited+Walu+Bay+Suva+Fiji" target="_blank" rel="noopener">Find us in Walu Bay</a>
+  <div id="top">
+  <div class="scene">
+  <section class="hero" aria-label="Western Marine">
+    <div class="hero-media"><img src="assets/voyage/000.webp" alt="" fetchpriority="high"></div>
+    <div class="voyage" hidden>
+      <div class="vessel">
+        <canvas width="1280" height="720" aria-hidden="true"></canvas>
+        <button class="pin" style="left:59%;top:68%" aria-label="Explore the hull in 3D"><span>Hull</span></button>
+        <button class="pin" style="left:73%;top:62%" aria-label="Explore paint in 3D"><span>Paint</span></button>
+        <button class="pin" style="left:86%;top:44%" aria-label="Explore parts in 3D"><span>Parts</span></button>
       </div>
-      <ul class="proof">
-        <li>4.6 / 5 on Google</li>
-        <li>In business since 2003</li>
-        <li>Direct importer</li>
-        <li>Leading refrigerant gas importer</li>
-      </ul>
+    </div>
+    <div class="hero-copy">
+
+      <div aria-live="polite">
+        <h1>Marine supplies<br>for Fiji.</h1>
+        <p class="hero-sub">Spare parts, fiberglass, APCO paints and engineering in Suva since 2003.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-brass" id="browse" href="#products">Explore products <!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-arrow-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg> </a>
+        <button class="btn btn-ghost" id="explore"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-box" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /> <path d="m3.3 7 8.7 5 8.7-5" /> <path d="M12 22V12" /> </svg>  Explore in 3D</button>
+      </div>
     </div>
     <div class="hero-foot">
-      <ul class="stats">
-        <li class="stat"><strong><span data-count="23">23</span>+</strong><span>Years serving Fiji</span></li>
-        <li class="stat"><strong>6</strong><span>Product divisions</span></li>
-        <li class="stat"><strong>1</strong><span>Roof — everything in one store</span></li>
-        <li class="stat"><strong>4.6<span aria-hidden="true">★</span></strong><span>Google customer rating</span></li>
-      </ul>
-      <a class="scroll-cue" href="#about"><span>Scroll</span><i aria-hidden="true"></i></a>
+      <button aria-label="Previous slide"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-arrow-left" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /> </svg> </button>
+      <button aria-label="Next slide"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-arrow-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg> </button>
+      <div class="scroll-guide" aria-hidden="true"><span>↓</span> Scroll to sail</div>
+      <span id="number">01</span><i></i>03
+      <a href="https://www.google.com/maps/search/?api=1&query=Western+Marine+Limited+Walu+Bay+Suva+Fiji"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /> </svg>  Walu Bay, Suva</a>
     </div>
   </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Fiberglass</span><span>Polyester resin</span><span>Marine paints</span><span>Antifouling</span><span>Zinc anodes</span><span>Mooring &amp; chains</span><span>Fishing tackle</span><span>Hardware &amp; tools</span><span>Batteries &amp; lubes</span><span>TCL &amp; AUX air-con</span><span>Refrigerant gas</span>
-      <span>Fiberglass</span><span>Polyester resin</span><span>Marine paints</span><span>Antifouling</span><span>Zinc anodes</span><span>Mooring &amp; chains</span><span>Fishing tackle</span><span>Hardware &amp; tools</span><span>Batteries &amp; lubes</span><span>TCL &amp; AUX air-con</span><span>Refrigerant gas</span>
-    </div>
+  <nav class="ranges" aria-label="Products and services"><a href="#products" data-range="marine"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-anchor" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /> </svg> Spare parts</a>
+<a href="#products" data-range="fiberglass"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-layers" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /> </svg> Fiberglass</a>
+<a href="#products" data-range="paints"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-paint-bucket" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 7 6 2" /> <path d="M18.992 12H2.041" /> <path d="M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595" /> <path d="m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33" /> </svg> APCO paints</a>
+<a href="#services"><!-- @license lucide-static v1.92.0 - ISC -->
+<svg aria-hidden="true"
+  class="lucide lucide-droplet"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.65"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7" />
+</svg>
+Lubricants</a>
+<a href="#products" data-range="aircon"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-snowflake" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="m10 20-1.25-2.5L6 18" /> <path d="M10 4 8.75 6.5 6 6" /> <path d="m14 20 1.25-2.5L18 18" /> <path d="m14 4 1.25 2.5L18 6" /> <path d="m17 21-3-6h-4" /> <path d="m17 3-3 6 1.5 3" /> <path d="M2 12h6.5L10 9" /> <path d="m20 10-1.5 2 1.5 2" /> <path d="M22 12h-6.5L14 15" /> <path d="m4 10 1.5 2L4 14" /> <path d="m7 21 3-6-1.5-3" /> <path d="m7 3 3 6h4" /> </svg> Air conditioning</a>
+<a href="#services"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-wrench" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /> </svg> Engineering</a>
+</nav>
   </div>
-
-  <section class="section" id="about">
-    <div class="wrap about-grid">
-      <div class="about-copy">
-        <p class="eyebrow">About Western Marine</p>
-        <h2 class="reveal">Built in Walu Bay. <em>Trusted across Fiji.</em></h2>
-        <p class="reveal">Western Marine Pte Ltd has been in business since <strong>2003</strong>, based in the heart of Suva's marine and industrial district at Walu Bay. What started as a marine supplier has grown into one of Fiji's most complete supply stores — serving fishing fleets, boat builders, workshops, resorts, contractors and homeowners.</p>
-        <p class="reveal">As a <strong>direct importer</strong>, we bring in stock by sea into Suva — from fiberglass materials and vessel equipment to workshop gear — so trade customers get range, availability and value in one place. We have also supplied and installed fishing equipment on commercial vessels, and we stand out as a <strong>leading importer of refrigerant gas in Fiji</strong>.</p>
-        <ul class="checks reveal">
-          <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Direct importing — better range &amp; value</li>
-          <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Fiberglass specialists — Fiji's premier destination</li>
-          <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Full range of decorative, industrial &amp; marine paints</li>
-          <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Air-con sales with warranty &amp; technical support</li>
-          <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Trade, fleet &amp; wholesale supply</li>
-          <li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Knowledgeable in-store advice</li>
-        </ul>
-        <div class="visit reveal">
-          <div>
-            <b>Visit the store</b>
-            <span>Corner of Foster &amp; Amra St, Walu Bay — P.O. Box 12833, Suva</span>
-          </div>
-          <a class="btn btn-dark" href="#contact">Talk to sales <span class="arr" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-      <figure class="about-frame reveal">
-        <img src="assets/images/about.webp" width="1400" height="980" alt="Fishing boats alongside an industrial harbour wall, illustrative of a working waterfront like Walu Bay" loading="lazy" decoding="async">
-        <figcaption>Illustrative photograph — not the Walu Bay store.</figcaption>
-      </figure>
+  </div>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <button id="close" aria-label="Close"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg> </button>
+    <h2 id="viewer-title">Explore the boat</h2>
+    <div id="stage" tabindex="0" aria-label="Boat model. Use arrow keys to rotate."></div>
+    <div class="view-controls" role="group" aria-label="Camera controls">
+      <button id="view-out" aria-label="Zoom out" title="Zoom out"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-minus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> </svg></button>
+      <button id="view-in" aria-label="Zoom in" title="Zoom in"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-plus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /> </svg></button>
+      <button id="view-spin" aria-pressed="false" aria-label="Auto rotate" title="Auto rotate"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-rotate-3d" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m15.194 13.707 3.814 1.86-1.86 3.814" /> <path d="M16.472 7.528A5 10 0 1 0 13 21.798" /> <path d="M21.798 11A10 5 0 1 0 19 15.57" /> </svg></button>
+      <button id="view-reset" aria-label="Reset view" title="Reset view"><!-- @license lucide-static v1.92.0 - ISC --> <svg aria-hidden="true" class="lucide lucide-scan" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> </svg></button>
     </div>
-  </section>
-
+    <small id="hint">Drag to rotate / Scroll or pinch to zoom / Select a point</small>
+    <div id="parts"><button>Hull</button><button>Paint</button><button>Parts</button></div>
+    <p id="tip" aria-live="polite"></p>
+    <a href="#products" class="btn btn-brass" id="part-link"></a>
+  </dialog>
   <section class="section section-white" id="products">
     <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">Products</p>
-        <h2>Everything under <em>one roof</em></h2>
-        <p class="dek">Tap a division to filter the range. Can't find something? As a direct importer, we can often source it for you — just ask.</p>
+      <header class="section-head">
+        <h2>Our product range</h2>
+        <p class="dek">Choose a category, then ask our team for current stock and pricing.</p>
       </header>
       <div class="filters-bar">
         <div class="filters" role="group" aria-label="Filter products">
           <button class="chip" type="button" data-filter="all" aria-pressed="true">All products</button>
           <button class="chip" type="button" data-filter="fiberglass" aria-pressed="false">Fiberglass</button>
-          <button class="chip" type="button" data-filter="paints" aria-pressed="false">Paints</button>
-          <button class="chip" type="button" data-filter="marine" aria-pressed="false">Marine hardware</button>
-          <button class="chip" type="button" data-filter="fishing" aria-pressed="false">Fishing</button>
-          <button class="chip" type="button" data-filter="aircon" aria-pressed="false">Air-con &amp; refrigeration</button>
-          <button class="chip" type="button" data-filter="hardware" aria-pressed="false">Hardware &amp; tools</button>
+          <button class="chip" type="button" data-filter="paints" aria-pressed="false">APCO paints</button>
+          <button class="chip" type="button" data-filter="marine" aria-pressed="false">Marine parts</button>
+          <button class="chip" type="button" data-filter="aircon" aria-pressed="false">Air conditioning</button>
+          <button class="chip" type="button" data-filter="hardware" aria-pressed="false">Lubricants &amp; hardware</button>
         </div>
-        <p class="filter-status" id="filterStatus" aria-live="polite">Showing all 6 divisions</p>
+        <p class="filter-status" id="filterStatus" aria-live="polite">Showing all 5 categories</p>
       </div>
       <div class="catalogue" id="prodGrid">
         <article class="prod reveal" data-cat="fiberglass" data-flip="0">
@@ -182,16 +151,10 @@
             <img src="assets/images/fiberglass.webp" width="1400" height="1000" alt="Illustrative image of a boatbuilder fairing a hull in a yard, the kind of construction Western Marine's fiberglass materials support" loading="lazy" decoding="async">
           </div>
           <div class="prod-body">
-            <p class="prod-kicker"><span>01 — Core speciality</span></p>
             <h3>Fiberglass &amp; Composites</h3>
-            <p>Fiji's premier destination for top-quality fiberglass materials — for boat construction, automotive repairs and industrial projects.</p>
-            <ul class="specs">
-              <li>Polyester resin &amp; catalyst</li>
-              <li>Chopped strand mat (CSM)</li>
-              <li>Woven roving &amp; fiberglass cloth</li>
-              <li>PU foam, gelcoat &amp; fillers</li>
-            </ul>
-            <a class="enquire" href="#contact" data-product="Fiberglass &amp; Composites">Enquire about fiberglass <span class="arr" aria-hidden="true">→</span></a>
+            <p>For a repair, tell us the existing laminate type and the size of the damaged area. For a new build, send your materials list.</p>
+            <ul class="specs"><li>Polyester laminating resin with MEKP hardener</li><li>Chopped strand mat</li><li>Woven roving and fiberglass cloth</li><li>Two-part PU foam</li></ul>
+            <a class="enquire" href="#contact" data-product="Fiberglass &amp; Composites">Ask about fiberglass</a>
           </div>
         </article>
         <article class="prod reveal" data-cat="paints" data-flip="1">
@@ -199,16 +162,10 @@
             <img src="assets/images/paints.webp" width="1400" height="980" alt="Illustrative image of a painter coating fishing-boat hulls in a yard" loading="lazy" decoding="async">
           </div>
           <div class="prod-body">
-            <p class="prod-kicker"><span>02 — Decorative · Industrial · Marine</span></p>
-            <h3>Paints &amp; Coatings</h3>
-            <p>A full range of decorative, industrial and marine paints for homes, buildings, workshops and vessels — above and below the waterline.</p>
-            <ul class="specs">
-              <li>Marine paints &amp; antifouling</li>
-              <li>Primers, enamels &amp; topcoats</li>
-              <li>Industrial &amp; protective coatings</li>
-              <li>Brushes, rollers &amp; prep supplies</li>
-            </ul>
-            <a class="enquire" href="#contact" data-product="Paints &amp; Coatings">Enquire about paints <span class="arr" aria-hidden="true">→</span></a>
+            <h3>APCO Paints &amp; Coatings</h3>
+            <p>Western Marine is an APCO Coatings dealer in Suva. Tell us what you’re painting, the surface area and how the surface will be exposed to water or weather.</p>
+            <ul class="specs"><li>Decorative paints</li><li>Industrial paints</li><li>Marine paints</li></ul>
+            <a class="enquire" href="#contact" data-product="APCO Paints &amp; Coatings">Ask about APCO paints</a>
           </div>
         </article>
         <article class="prod reveal" data-cat="marine" data-flip="0">
@@ -216,195 +173,136 @@
             <img src="assets/images/marine.webp" width="1400" height="1000" alt="Illustrative close-up of heavy mooring rope made fast on metal cleats" loading="lazy" decoding="async">
           </div>
           <div class="prod-body">
-            <p class="prod-kicker"><span>03 — Chandlery</span></p>
-            <h3>Marine Hardware &amp; Stores</h3>
-            <p>The essential stores that keep vessels safe, secure and seaworthy — in stock for commercial fleets and private boats alike.</p>
-            <ul class="specs">
-              <li>Zinc anodes</li>
-              <li>Mooring lines, chains &amp; anchors</li>
-              <li>Shackles, ropes &amp; fittings</li>
-              <li>Marine batteries &amp; lubricants</li>
-            </ul>
-            <a class="enquire" href="#contact" data-product="Marine Hardware &amp; Stores">Enquire about marine hardware <span class="arr" aria-hidden="true">→</span></a>
+            <h3>Marine supplies &amp; spare parts</h3>
+            <p>Looking for a replacement part? Include the make, model and part number in your enquiry. A photo of the original part or nameplate can help identify it.</p>
+
+            <a class="enquire" href="#contact" data-product="Marine Supplies &amp; Spare Parts">Ask about marine parts</a>
           </div>
         </article>
-        <article class="prod reveal" data-cat="fishing" data-flip="1">
-          <div class="prod-media">
-            <img src="assets/images/fishing.webp" width="1400" height="1000" alt="Illustrative image of a fishing rod and spinning reel" loading="lazy" decoding="async">
-          </div>
-          <div class="prod-body">
-            <p class="prod-kicker"><span>04 — Commercial &amp; recreational</span></p>
-            <h3>Fishing Tackle &amp; Equipment</h3>
-            <p>From weekend fishing to commercial long-line operations — including vessel fishing equipment supply and installation.</p>
-            <ul class="specs">
-              <li>Rods, reels, lures &amp; line</li>
-              <li>Hooks, nets &amp; tackle</li>
-              <li>Commercial fishing gear</li>
-              <li>Hydraulic long-line equipment*</li>
-            </ul>
-            <a class="enquire" href="#contact" data-product="Fishing Tackle &amp; Equipment">Enquire about fishing gear <span class="arr" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-        <article class="prod reveal" data-cat="aircon" data-flip="0">
+        <article class="prod reveal" data-cat="aircon" data-flip="1">
           <div class="prod-media">
             <img src="assets/images/aircon.webp" width="1400" height="1000" alt="Illustrative image of a technician checking refrigerant gauges on an outdoor air-conditioning unit" loading="lazy" decoding="async">
           </div>
           <div class="prod-body">
-            <p class="prod-kicker"><span>05 — TCL · AUX · Refrigerant gas</span></p>
-            <h3>Air-Con &amp; Refrigeration</h3>
-            <p>A leading importer of refrigerant gas in Fiji, supplying TCL and AUX air-conditioning units with warranty and technical support.</p>
-            <ul class="specs">
-              <li>TCL &amp; AUX split systems</li>
-              <li>Refrigerant gas — trade supply</li>
-              <li>Copper, fittings &amp; installation gear</li>
-              <li>Service support &amp; advice</li>
-            </ul>
-            <a class="enquire" href="#contact" data-product="Air-Con &amp; Refrigeration">Enquire about air-con <span class="arr" aria-hidden="true">→</span></a>
+            <h3>Air conditioning &amp; refrigerant gas</h3>
+            <p>For an air conditioner, include the room dimensions. For refrigerant gas, copy the refrigerant designation from the equipment label so the team can check availability.</p>
+
+            <a class="enquire" href="#contact" data-product="Air Conditioning &amp; Refrigerant Gas">Ask about air conditioning</a>
           </div>
         </article>
-        <article class="prod reveal" data-cat="hardware" data-flip="1">
+        <article class="prod reveal" data-cat="hardware" data-flip="0">
           <div class="prod-media">
             <img src="assets/images/tools.webp" width="1400" height="980" alt="Illustrative image of outboard motors and marine engines in a workshop" loading="lazy" decoding="async">
           </div>
           <div class="prod-body">
-            <p class="prod-kicker"><span>06 — Workshop ready</span></p>
-            <h3>Hardware, Tools &amp; Automotive</h3>
-            <p>Everyday hardware and workshop essentials for trades, garages, farms and home projects across Viti Levu and beyond.</p>
-            <ul class="specs">
-              <li>Hand tools &amp; power tool accessories</li>
-              <li>Automotive &amp; marine batteries</li>
-              <li>Lubricants &amp; workshop consumables</li>
-              <li>Fasteners, fittings &amp; safety gear</li>
-            </ul>
-            <a class="enquire" href="#contact" data-product="Hardware, Tools &amp; Automotive">Enquire about hardware <span class="arr" aria-hidden="true">→</span></a>
+            <h3>Lubricants &amp; Hardware</h3>
+            <p>For lubricant enquiries, include the equipment model, oil grade and volume required. For hardware, send the dimensions and quantity you need.</p>
+            <ul class="specs"><li>Lubricants for machinery</li><li>Hydraulic oil enquiries</li><li>General hardware</li></ul>
+            <a class="enquire" href="#contact" data-product="Lubricants &amp; Hardware">Ask about workshop supplies</a>
           </div>
         </article>
       </div>
-      <p class="fine">* Commercial vessel equipment supplied and installed by contract — ask our team for details.</p>
     </div>
   </section>
 
   <section class="section section-dark" id="services">
     <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow light">Services</p>
-        <h2>More than a store — <em>a supply partner</em></h2>
+      <header class="section-head">
+        <h2>Workshop engineering</h2>
+        <p class="dek">Contact the Walu Bay team with your job details to check scope, timing and pricing.</p>
       </header>
       <ol class="svc-list">
-        <li class="svc-item reveal"><span class="num">01</span><div><h3>Vessel Supply &amp; Installation</h3><p>Supply and installation of fishing and vessel equipment for commercial operators — handled by contract, from sourcing to fitting on board.</p></div></li>
-        <li class="svc-item reveal"><span class="num">02</span><div><h3>Boat Building Materials</h3><p>Complete fiberglass material packages for boat builders and repair yards — resin, mat, roving, cloth and foam, with practical advice on quantities.</p></div></li>
-        <li class="svc-item reveal"><span class="num">03</span><div><h3>Trade &amp; Wholesale Supply</h3><p>Regular supply for fleets, resorts, contractors, workshops and resellers. Talk to sales about trade accounts and bulk orders.</p></div></li>
-        <li class="svc-item reveal"><span class="num">04</span><div><h3>Air-Con Sales &amp; Support</h3><p>TCL and AUX units sold with warranty and technical support, plus refrigerant gas and installation materials for technicians.</p></div></li>
-        <li class="svc-item reveal"><span class="num">05</span><div><h3>Import Sourcing</h3><p>Need a specific part or product line? As direct importers into Suva, we can source items through our overseas supply network.</p></div></li>
-        <li class="svc-item reveal"><span class="num">06</span><div><h3>In-Store Expert Advice</h3><p>Not sure which resin, paint system or anode you need? Our counter team helps you leave with the right product the first time.</p></div></li>
+        <li class="svc-item"><span class="num">01</span><div><h3>Machining</h3><p>Send a drawing or photo of the component with its dimensions, material and required tolerances.</p>
+          <a class="enquire" href="#contact" data-product="Machining">Discuss your job</a></div></li>
+        <li class="svc-item"><span class="num">02</span><div><h3>Welding</h3><p>Describe the joint or damage, the metal involved and the thickness of the parts to be joined.</p>
+          <a class="enquire" href="#contact" data-product="Welding">Discuss your job</a></div></li>
+        <li class="svc-item"><span class="num">03</span><div><h3>Hydraulic hose fabrication</h3><p>Include the hose markings, overall length and a photo of each end fitting so the workshop can review your requirements.</p>
+          <a class="enquire" href="#contact" data-product="Hydraulic hose fabrication">Discuss your job</a></div></li>
+        <li class="svc-item"><span class="num">04</span><div><h3>Hydraulic repairs</h3><p>Tell us which machine is affected, what changed and when the problem began. Call to confirm workshop availability.</p>
+          <a class="enquire" href="#contact" data-product="Hydraulic repairs">Discuss your job</a></div></li>
       </ol>
     </div>
   </section>
 
-  <section class="section section-mist" id="customers">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">Who we serve</p>
-        <h2>Trusted by Fiji's <em>working waterfront</em></h2>
-      </header>
-      <div class="who-grid">
-        <article class="who reveal">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h24l-2.2 4.2a3 3 0 0 1-2.7 1.8H8.9a3 3 0 0 1-2.7-1.8L4 20z"/><path d="M7 20l2.2-7h13.6L25 20"/><path d="M16 13V7"/><path d="M16 7h6l-2 3h-4"/></svg></div>
-          <h3>Fishing Fleets</h3>
-          <p>Commercial vessels needing gear, stores, paints and equipment — fast, in one stop.</p>
-        </article>
-        <article class="who reveal">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22l11 5 11-5"/><path d="M5 16l11 5 11-5L16 11 5 16z"/></svg></div>
-          <h3>Boat Builders</h3>
-          <p>Fiberglass, resin and finishing materials for new builds and repairs.</p>
-        </article>
-        <article class="who reveal">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 22h24"/><path d="M8 22a8 8 0 0 1 16 0"/><path d="M16 6v3M7.5 11.5l2 2M24.5 11.5l-2 2"/></svg></div>
-          <h3>Resorts &amp; Hotels</h3>
-          <p>Air-con, paints, hardware and maintenance supplies for island properties.</p>
-        </article>
-        <article class="who reveal">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8l5 5-9.5 9.5H9.5V17.5L19 8z"/><path d="M16.5 10.5l5 5"/></svg></div>
-          <h3>Workshops &amp; Industry</h3>
-          <p>Tools, coatings, lubricants and industrial supplies for daily operations.</p>
-        </article>
-        <article class="who reveal">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14.5L16 6l11 8.5"/><path d="M8 13.5V25h16V13.5"/><path d="M13 25v-6h6v6"/></svg></div>
-          <h3>Homeowners &amp; DIY</h3>
-          <p>Paints, tools, fishing gear and air-con for the home — with friendly advice.</p>
-        </article>
-      </div>
-      <div class="rating-band reveal">
-        <div>
-          <strong>4.6 <span>/ 5</span></strong>
-          <p>Rated 4.6 / 5 by customers on Google. Visit us in Walu Bay and see why Suva's marine trade keeps coming back since 2003.</p>
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <h2 class="reveal">At home in Walu Bay</h2>
+        <p>Founded in 2003, Western Marine Pte Ltd supplies marine businesses from 177 Foster Road in Suva. Our shop and engineering workshop bring parts, materials and repair services together in Walu Bay.</p>
+        <p>Ask the counter team about fiberglass materials, spare parts and lubricants. As an APCO Coatings dealer, we also supply decorative, industrial and marine paints.</p>
+        <div class="visit reveal">
+          <div>
+            <b>Visit the store</b>
+            <span>177 Foster Road, Walu Bay, Suva</span>
+          </div>
+          <a class="btn btn-dark" href="#contact">Talk to sales</a>
         </div>
-        <a class="btn btn-brass" href="https://www.google.com/maps/search/?api=1&query=Western+Marine+Limited+Walu+Bay+Suva+Fiji" target="_blank" rel="noopener">Get directions <span class="arr" aria-hidden="true">→</span></a>
       </div>
+      <figure class="about-frame reveal">
+        <img src="assets/images/about.webp" width="1400" height="980" alt="Fishing boats moored at an industrial wharf" loading="lazy" decoding="async">
+        <figcaption>Illustrative photograph — not the Walu Bay store.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="section" id="faq">
+  <section class="section section-mist" id="faq">
     <div class="wrap faq-layout">
       <header class="faq-intro reveal">
-        <p class="eyebrow">Good to know</p>
-        <h2>Questions, <em>answered</em></h2>
-        <p class="dek">Hours, location, trade accounts and what we can source if it isn't on the shelf.</p>
+        <h2>Questions, answered</h2>
+        <p class="dek">Store hours, product enquiries and workshop services.</p>
       </header>
-      <div class="acc reveal">
+      <div class="acc">
         <h3>
-          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq1" id="faq1-btn">Where exactly is Western Marine?<span class="plus" aria-hidden="true"></span></button>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq1" id="faq1-btn">Where is Western Marine?<span class="plus" aria-hidden="true"></span></button>
         </h3>
         <div class="acc-panel" id="faq1" role="region" aria-labelledby="faq1-btn">
-          <div><p>177 Foster Road, Walu Bay, Suva — on the corner of Foster Road and Amra Street. Our postal address is P.O. Box 12833, Suva, Fiji. Walu Bay is Suva's marine and industrial hub, minutes from the city centre and the wharf.</p></div>
+          <div><p>Visit us at 177 Foster Road, Walu Bay, Suva, Fiji. <a href="https://www.google.com/maps/search/?api=1&amp;query=Western+Marine+Limited+Walu+Bay+Suva+Fiji">Get directions</a>.</p></div>
         </div>
         <h3>
-          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq2" id="faq2-btn">What are your opening hours?<span class="plus" aria-hidden="true"></span></button>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq2" id="faq2-btn">When is the shop open?<span class="plus" aria-hidden="true"></span></button>
         </h3>
         <div class="acc-panel" id="faq2" role="region" aria-labelledby="faq2-btn">
-          <div><p>Monday to Friday 8:00am–5:00pm and Saturday 8:00am–1:00pm. Sunday hours vary — please call <a href="tel:+6793319888">+679 331 9888</a> to confirm before visiting on a Sunday.</p></div>
+          <div><p>Monday to Friday, 8am to 5pm, and Saturday, 8am to 1pm. Please <a href="tel:+6793319888">call before visiting on a Sunday</a>.</p></div>
         </div>
         <h3>
-          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq3" id="faq3-btn">Do you sell to the public, or trade only?<span class="plus" aria-hidden="true"></span></button>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq3" id="faq3-btn">What work does the workshop handle?<span class="plus" aria-hidden="true"></span></button>
         </h3>
         <div class="acc-panel" id="faq3" role="region" aria-labelledby="faq3-btn">
-          <div><p>Both. Homeowners, boat owners and DIY customers are welcome in store, and we also supply trade, fleets, resorts, contractors and resellers.</p></div>
+          <div><p>The workshop offers machining, welding, hydraulic hose fabrication and hydraulic repairs. Contact the team before bringing in equipment to confirm the scope and timing.</p></div>
         </div>
         <h3>
-          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq4" id="faq4-btn">What fiberglass products do you stock?<span class="plus" aria-hidden="true"></span></button>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq4" id="faq4-btn">Which fiberglass materials can I ask about?<span class="plus" aria-hidden="true"></span></button>
         </h3>
         <div class="acc-panel" id="faq4" role="region" aria-labelledby="faq4-btn">
-          <div><p>Polyester resin, chopped strand mat, woven roving, fiberglass cloth, PU foam and related materials for boat construction, automotive repairs and industrial projects.</p></div>
+          <div><p>Polyester laminating resin, MEKP hardener, chopped strand mat, woven roving, fiberglass cloth and two-part PU foam. Please check current stock before visiting.</p></div>
         </div>
         <h3>
-          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq5" id="faq5-btn">Which air-conditioning brands do you carry?<span class="plus" aria-hidden="true"></span></button>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq5" id="faq5-btn">Which paints do you supply?<span class="plus" aria-hidden="true"></span></button>
         </h3>
         <div class="acc-panel" id="faq5" role="region" aria-labelledby="faq5-btn">
-          <div><p>We supply TCL and AUX air-conditioning units with warranty and technical support, and we are a leading importer of refrigerant gas in Fiji for the trade.</p></div>
+          <div><p>We are an APCO Coatings dealer for decorative, industrial and marine paints. Tell us about the surface and the finish you need.</p></div>
         </div>
         <h3>
-          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq6" id="faq6-btn">Can you source a product you don't have in stock?<span class="plus" aria-hidden="true"></span></button>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq6" id="faq6-btn">How can I check stock or request a quote?<span class="plus" aria-hidden="true"></span></button>
         </h3>
         <div class="acc-panel" id="faq6" role="region" aria-labelledby="faq6-btn">
-          <div><p>Often, yes. As direct importers we can source many items through our overseas suppliers. Call <a href="tel:+6793319888">+679 331 9888</a> or email <a href="mailto:sales@wm2003.com">sales@wm2003.com</a> with the details and our team will advise.</p></div>
+          <div><p>Call <a href="tel:+6793319888">+679 331 9888</a> or email <a href="mailto:sales@wm2003.com">sales@wm2003.com</a> with your product details and quantity. Attach photos or drawings in your email app.</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-mist" id="contact">
+  <section class="section section-white" id="contact">
     <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">Contact</p>
-        <h2>Visit, call or <em>send an enquiry</em></h2>
+      <header class="section-head">
+        <h2>Visit, call or send an enquiry</h2>
       </header>
       <div class="contact-grid">
-        <div class="info-card reveal">
+        <div class="info-card">
           <h3>Western Marine Pte Ltd</h3>
-          <p class="open-state" id="openState" hidden></p>
           <div class="info-row">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
-            <div><b>Address</b>177 Foster Road, Walu Bay<br>Corner of Foster &amp; Amra St<br>P.O. Box 12833, Suva, Fiji</div>
+            <div><b>Address</b>177 Foster Road, Walu Bay<br>Suva, Fiji</div>
           </div>
           <div class="info-row">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 4h3l2 5-2 1a12 12 0 0 0 5 5l1-2 5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg>
@@ -416,7 +314,7 @@
           </div>
           <div class="info-row">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.4-3 3.8-4.5 7-4.5S17.6 16 19 19"/></svg>
-            <div><b>Sales Manager</b>Livai Volavola Valo<br><a href="tel:+6799988896">+679 998 8896</a> · <a href="mailto:livai@wm2003.com">livai@wm2003.com</a></div>
+            <div><b>Shop enquiries</b><a href="mailto:shop@wm2003.com">shop@wm2003.com</a></div>
           </div>
           <div class="info-row">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 2.5 15.2 0 18M12 3c-2.5 2.8-2.5 15.2 0 18"/></svg>
@@ -427,9 +325,9 @@
             <tr><td>Saturday</td><td>8:00am – 1:00pm</td></tr>
             <tr><td>Sunday</td><td>Call to confirm</td></tr>
           </table>
-          <a class="btn btn-brass" href="https://www.google.com/maps/search/?api=1&query=Western+Marine+Limited+Walu+Bay+Suva+Fiji" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-brass" href="https://www.google.com/maps/search/?api=1&query=Western+Marine+Limited+Walu+Bay+Suva+Fiji" target="_blank" rel="noopener">Open in Google Maps</a>
         </div>
-        <form class="enquiry reveal" id="enquiryForm">
+        <form class="enquiry" id="enquiryForm">
           <h3>Send an enquiry</h3>
           <p>Fill this in and we'll open it in your email app, addressed to our sales team — or copy the summary and send it any way you like.</p>
           <div class="form-row">
@@ -444,24 +342,26 @@
           </div>
           <label for="fProduct">I'm interested in</label>
           <select id="fProduct" name="product">
+            <option>General enquiry</option>
             <option>Fiberglass &amp; Composites</option>
-            <option>Paints &amp; Coatings</option>
-            <option>Marine Hardware &amp; Stores</option>
-            <option>Fishing Tackle &amp; Equipment</option>
-            <option>Air-Con &amp; Refrigeration</option>
-            <option>Hardware, Tools &amp; Automotive</option>
-            <option>Trade / Wholesale Supply</option>
-            <option>Something else / Sourcing</option>
+            <option>APCO Paints &amp; Coatings</option>
+            <option>Marine Supplies &amp; Spare Parts</option>
+            <option>Air Conditioning &amp; Refrigerant Gas</option>
+            <option>Lubricants &amp; Hardware</option>
+            <option>Machining</option>
+            <option>Welding</option>
+            <option>Hydraulic hose fabrication</option>
+            <option>Hydraulic repairs</option>
           </select>
           <label for="fMsg">Message <span class="req">*</span></label>
           <textarea id="fMsg" name="message" required placeholder="Tell us what you need — product, quantity, vessel or project…"></textarea>
           <div class="form-actions">
-            <button type="submit" class="btn btn-dark">Send via email <span class="arr" aria-hidden="true">→</span></button>
+            <button type="submit" class="btn btn-dark">Send via email</button>
             <button type="button" class="btn btn-line" id="copyBtn">Copy enquiry</button>
             <a class="btn btn-line" href="tel:+6793319888">Call instead</a>
           </div>
           <div id="copyMsg" role="status" aria-live="polite"></div>
-          <p class="form-note">Your enquiry goes to sales@wm2003.com. For urgent trade orders, calling is fastest: +679 331 9888.</p>
+          <p class="form-note">Review the draft in your email app and send it to sales@wm2003.com.</p>
         </form>
       </div>
     </div>
@@ -473,17 +373,16 @@
     <div class="foot-grid">
       <div>
         <h2>Western Marine Pte Ltd</h2>
-        <p>One stop shop for marine supplies — a full range of decorative, industrial &amp; marine paints, fiberglass, hardware, fishing and air-conditioning. In business since 2003, Walu Bay, Suva.</p>
+        <p>Marine supplies, APCO paints and workshop engineering in Walu Bay, Suva, since 2003.</p>
       </div>
       <div>
         <h3>Products</h3>
         <ul>
-          <li><a href="#products">Fiberglass &amp; Composites</a></li>
-          <li><a href="#products">Paints &amp; Coatings</a></li>
-          <li><a href="#products">Marine Hardware</a></li>
-          <li><a href="#products">Fishing Tackle</a></li>
-          <li><a href="#products">Air-Con &amp; Refrigeration</a></li>
-          <li><a href="#products">Hardware &amp; Tools</a></li>
+          <li><a href="#products" data-range="fiberglass">Fiberglass</a></li>
+          <li><a href="#products" data-range="paints">APCO paints</a></li>
+          <li><a href="#products" data-range="marine">Marine parts</a></li>
+          <li><a href="#products" data-range="aircon">Air conditioning</a></li>
+          <li><a href="#products" data-range="hardware">Lubricants</a></li>
         </ul>
       </div>
       <div>
@@ -499,7 +398,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 Western Marine Pte Ltd · Suva, Fiji · Since 2003</span>
+      <span>© 2026 Western Marine Pte Ltd, Suva, Fiji. Since 2003.</span>
       <span>Concept site · not wm2003.com</span>
     </div>
     <p class="concept-note">This is a concept website prepared for Western Marine Pte Ltd. It is not the company's official website — that remains <a href="https://www.wm2003.com" target="_blank" rel="noopener">wm2003.com</a>. Photography is illustrative — it shows the types of products, work and harbour settings the company supplies, rather than the actual store, workshop or staff.</p>
@@ -511,7 +410,8 @@
   <a href="#contact">Enquire</a>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+<script src="js/voyage.js" defer></script>
+<script src="js/explore.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>

@@ -2,18 +2,16 @@
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var header = document.getElementById("header");
   var progress = document.querySelector(".progress > span");
-  var heroImg = document.querySelector(".hero-media img");
-  var hero = document.querySelector(".hero");
   var menuBtn = document.getElementById("menuBtn");
   var panel = document.getElementById("navPanel");
   var main = document.getElementById("main");
   var footer = document.querySelector(".site-footer");
   var dock = document.querySelector(".dock");
-  var lenis = null;
+
   var menuToken = 0;
 
   function scrollY() {
-    return lenis ? lenis.scroll : window.scrollY || window.pageYOffset || 0;
+    return window.scrollY || window.pageYOffset || 0;
   }
 
   function onScroll(progressValue) {
@@ -23,29 +21,9 @@
     if (progress) progress.style.transform = "scaleX(" + p + ")";
     if (header) header.classList.toggle("is-shrunk", y > 16);
     document.documentElement.classList.toggle("scrolled", y > 280);
-    if (!reduce && heroImg && hero) {
-      var cap = hero.offsetHeight * 0.12;
-      var shift = Math.min(y * 0.16, cap);
-      heroImg.style.transform = "translate3d(0," + shift.toFixed(2) + "px,0) scale(1.04)";
-    }
   }
 
-  if (!reduce && window.Lenis) {
-    lenis = new window.Lenis({
-      lerp: 0.085,
-      wheelMultiplier: 0.9,
-      smoothWheel: true,
-      syncTouch: false
-    });
-    lenis.on("scroll", function (e) { onScroll(e.progress); });
-    function raf(t) {
-      lenis.raf(t);
-      requestAnimationFrame(raf);
-    }
-    requestAnimationFrame(raf);
-  } else {
-    window.addEventListener("scroll", function () { onScroll(); }, { passive: true });
-  }
+  window.addEventListener("scroll", function () { onScroll(); }, { passive: true });
   onScroll(0);
 
   document.addEventListener("click", function (e) {
@@ -57,8 +35,7 @@
     if (!target) return;
     e.preventDefault();
     if (panel && panel.classList.contains("is-open")) closeMenu(false);
-    if (lenis) lenis.scrollTo(target, { offset: -84, duration: reduce ? 0 : 1.05 });
-    else target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
     if (history.replaceState) history.replaceState(null, "", id);
   });
 
@@ -78,7 +55,7 @@
     document.documentElement.classList.add("menu-open");
     if (main) main.inert = true;
     if (footer) footer.inert = true;
-    if (lenis) lenis.stop();
+
     requestAnimationFrame(function () {
       panel.classList.add("is-open");
       var first = panel.querySelector("nav a");
@@ -95,7 +72,7 @@
     document.documentElement.classList.remove("menu-open");
     if (main) main.inert = false;
     if (footer) footer.inert = false;
-    if (lenis) lenis.start();
+
     if (restoreFocus !== false) menuBtn.focus();
     var finish = function () {
       if (token !== menuToken) return;
@@ -153,13 +130,13 @@
       chip.setAttribute("aria-pressed", chip.getAttribute("data-filter") === filter ? "true" : "false");
     });
     if (status) {
-      var label = "all divisions";
+      var label = "all categories";
       chips.forEach(function (chip) {
         if (chip.getAttribute("data-filter") === filter) label = chip.textContent.replace(/\s+/g, " ").trim();
       });
       status.textContent = filter === "all"
-        ? "Showing all " + n + " divisions"
-        : "Showing " + label + " · " + n + (n === 1 ? " division" : " divisions");
+        ? "Showing all " + n + " categories"
+        : "Showing " + label + " · " + n + (n === 1 ? " category" : " categories");
     }
   }
 
@@ -299,38 +276,6 @@
       });
     }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
     sections.forEach(function (s) { sio.observe(s); });
-  }
-
-  var openState = document.getElementById("openState");
-  if (openState) {
-    try {
-      var parts = new Intl.DateTimeFormat("en-US", {
-        timeZone: "Pacific/Fiji",
-        weekday: "short",
-        hour: "2-digit",
-        minute: "2-digit",
-        hourCycle: "h23"
-      }).formatToParts(new Date());
-      var map = {};
-      parts.forEach(function (part) { map[part.type] = part.value; });
-      var day = map.weekday;
-      var mins = parseInt(map.hour, 10) * 60 + parseInt(map.minute, 10);
-      var text = "";
-      if (day === "Sun") text = "Sunday — call to confirm today's hours";
-      else if (day === "Sat") {
-        text = mins >= 480 && mins < 780
-          ? "Open now · until 1:00pm Fiji time"
-          : "Closed now · Saturday hours are 8:00am–1:00pm";
-      } else {
-        text = mins >= 480 && mins < 1020
-          ? "Open now · until 5:00pm Fiji time"
-          : "Closed now · weekday hours are 8:00am–5:00pm";
-      }
-      openState.hidden = false;
-      openState.textContent = text;
-    } catch (err) {
-      openState.hidden = true;
-    }
   }
 
   document.querySelectorAll(".acc-btn").forEach(function (btn) {
