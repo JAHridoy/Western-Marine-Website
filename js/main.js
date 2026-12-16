@@ -171,7 +171,7 @@
     var message = document.getElementById("fMsg").value.trim();
     return {
       subject: "Website Enquiry — " + product + " — " + (name || "Customer"),
-      body: "Bula Western Marine team,\n\nName: " + name + "\nPhone: " + (phone || "—") + "\nInterested in: " + product + "\n\nMessage:\n" + message + "\n\n— Sent from the Western Marine concept website"
+      body: "Bula Western Marine team,\n\nName: " + name + "\nPhone: " + (phone || "—") + "\nInterested in: " + product + "\n\nMessage:\n" + message
     };
   }
 
